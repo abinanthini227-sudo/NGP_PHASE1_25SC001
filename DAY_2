@@ -130,3 +130,21 @@ class Main{
         
     }
 }
+
+// 12 ELECTRICITY
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int u = sc.nextInt();
+        if(u<=100)
+           System.out.println(u*10);
+        else if(u<=200)
+           System.out.println(1000+(u-100)*15);
+        else if(u<=300)
+           System.out.println(2500+(u-100)*20);
+        else
+           System.out.println(4500+(u-100)*25);
+        
+    }
+}
