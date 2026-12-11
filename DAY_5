@@ -251,19 +251,60 @@ public class Main{
         int key=sc.nextInt();
         for(int i=0;i<n;i++)
         {
-            if(arr[i]==key){
+            if(arr[i]==key)
+            {
                 flag=1;
                 break;
-            }
-           
-           
+            }  
         }
         if(flag==1)
             System.out.println("Found");
         else
-        System.out.println("Not Found");
-       
-       
-       
+        System.out.println("Not Found"); 
     }
+}
+
+// 9 SWAPPING ADJACENT ELEMENT
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int arr[]=new int[n];
+		for (int i = 0; i < n; i++)
+			arr[i] = sc.nextInt();
+			for(int i=0;i<n-1;i++)
+			{
+			    if(i%2==0)
+			    {
+			    int temp=arr[i];
+			    arr[i]=arr[i+1];
+			    arr[i+1]=temp;
+			    }
+			}
+	    for(int i=0;i<n;i++)
+	    System.out.print(arr[i]+" ");
+	}
+}
+
+// 10 COUNT 0&1 IN ARRAY 
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int arr[]=new int[n];
+		int count=0;
+		for (int i = 0; i < n; i++)
+		{
+			arr[i] = sc.nextInt();
+			if(arr[i]==0)
+			count++;
+		}
+		    for(int j=0;j<count;j++)
+		    System.out.print("0 ");
+            for(int i=0;i<n-count;i++)
+            System.out.print("1 ");
+		
+	}
 }
