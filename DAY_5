@@ -1,0 +1,241 @@
+// 1 HALLOW SQUARE
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int col,row;
+        for(row=0;row<n;row++,System.out.println())
+        {
+            for(col=0;col<n;col++)
+            {
+            if(row==0||row==n-1||col==0||col==n-1)
+               System.out.print("*");
+            else
+               System.out.print(" ");
+            }
+        }
+    }
+}
+
+// 2 CROSS PATTERN
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int col,row;
+        for(row=0;row<n;row++,System.out.println())
+        {
+            for(col=0;col<n;col++)
+            {
+            if(row==col||row+col==n-1)
+               System.out.print("*");
+            else
+               System.out.print(" ");
+            }
+        }
+    }
+}
+
+// 3 ALTERNATIVE 0&1 PATTERN
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int col,row;
+        for(row=0;row<n;row++,System.out.println())
+        {
+            for(col=0;col<n;col++)
+            {
+            if((row+col)%2==0)
+               System.out.print("0");
+            else
+               System.out.print("1");
+            }
+        }
+    }
+}
+
+// NOTES
+Data Structures 
+• When memory is allocated continuously, the memory blocks are 
+organized in a systematic manner. 
+• Data from the program is stored in the main memory (RAM). To store 
+and access this data efficiently, it must be arranged in an organized way.  
+• The method of organizing and managing data in memory is called a Data 
+Structure. 
+
+Definition: 
+A Data Structure is a way of organizing, storing, and managing data in memory 
+so that it can be accessed and modified efficiently. 
+
+Array 
+The most basic and widely used data structure is the Array. 
+
+What is an Array? 
+An array is a collection of elements of the same data type stored in 
+contiguous memory locations.
+
+Scalar Variable 
+A scalar variable can store only one value. 
+int n; 
+float f; 
+double x; 
+char ch; 
+Variable Stores 
+n 
+f 
+x 
+One integer 
+One float 
+One double 
+Variable Stores 
+ch 
+Array 
+int a[]=new int[5]; 
+One character 
+Stores 5 integer values using a single variable name.
+
+Advantages of Array 
+1. Stores multiple values using one variable name.  
+2. Memory is allocated continuously.  
+3. Easy access using index values.  
+4. Reduces the number of variables.  
+
+Syntax: 
+datatype arrayname[]=new datatype[];
+
+
+// 1 ARRAY PROGRAM
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int n=obj.nextInt(); // size of an array
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+        arr[i]=obj.nextInt();
+        for(int i=0;i<n;i++)
+        System.out.print(arr[i]+" ");
+    }
+}
+
+// 2 SUM OF ARRAY ELEMENTS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int n=obj.nextInt(); // size of an array
+        int arr[]=new int[n];
+        int sum=0;
+        for(int i=0;i<n;i++)
+        {
+        arr[i]=obj.nextInt();
+        sum=sum+arr[i];
+        }
+        System.out.print("SUM:"+sum);
+    }
+}
+
+// 3 COUNT ODD AND EVEN IN ARRAY
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        int oddcount=0,evencount=0;
+        for(int i=0;i<n;i++)
+        {
+            arr[i]=sc.nextInt();
+            if(arr[i]%2==0)
+               evencount++;
+            else
+               oddcount++;
+        }
+        System.out.println("EVEN COUNT:"+evencount);
+        System.out.println("ODD COUNT:"+oddcount);
+    }
+}
+
+// 4 SWAPPING OF 2 NUMBERS USING XOR OPERATION
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        a=a^b;
+        b=a^b;
+        a=a^b;
+        System.out.println("AFTER SWAPPING:"+a+" "+b);
+    }
+}
+
+// 5 REVERSE AN ARRAY
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+        arr[i]=sc.nextInt();
+        for(int i=n-1;i>=0;i--)   
+        System.out.print(arr[i]+" ");
+    }
+}
+
+// 6 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        int sum=0;
+        int count=0;
+        for(int i=0;i<n;i++)
+        {
+           arr[i]=sc.nextInt();
+           if((arr[i]%2==0)&&(arr[i]%3==0))
+           {
+              sum=sum+arr[i];
+              count++;
+           }
+        }
+           float ans=(float) sum/count;
+           System.out.printf("%.2f",ans);
+        
+    }
+}
+
+// 7 REVERSE AN ARRAY USING TEMP AND STORED IT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        for (int i = 0; i < n; i++) 
+        {
+            arr[i] = sc.nextInt();
+        }
+        int s=0;
+        int e=n-1;
+        while(s<e)
+        {
+            int temp=arr[s];
+            arr[s]=arr[e];
+            arr[e]=temp;
+            s++;
+            e--;
+        }
+        for(int i=0;i<n;i++)
+        System.out.print(arr[i]+" ");
+    }
+}
+
+// 8 LINEAR SEARCH USING ARRAY
