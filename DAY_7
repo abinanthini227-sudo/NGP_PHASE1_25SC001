@@ -1,0 +1,234 @@
+// 1 GET THE STRING INPUT FROMT THE USER
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+          Scanner sc=new Scanner(System.in);
+          String s=sc.next();
+          System.out.print(s);
+    }
+}
+
+// 2
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+          Scanner sc=new Scanner(System.in);
+          String s=sc.nextLine();
+          System.out.print(s);
+      }
+}
+
+// 3 LENGTH OF STRING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+          Scanner sc=new Scanner(System.in);
+          String s=sc.nextLine();
+          int c=0;
+          for(char ch:s.toCharArray())
+          c++;
+          System.out.print(c);
+    }
+}
+
+// 4 COUNT THE NO.OF WORDS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+          Scanner sc=new Scanner(System.in);
+          String s=sc.nextLine();
+          int space=0;
+          for(char ch:s.toCharArray())
+          {
+          if(ch==' ')
+          space++;
+          }
+          System.out.print("NO.OF WORDS:"+(space+1));
+    }
+}
+
+// 5
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+          Scanner sc=new Scanner(System.in);
+          String s=sc.nextLine().trim();
+          int space=0;
+          for(char ch:s.toCharArray())
+          {
+          if(ch==' ')
+          space++;
+          }
+          System.out.print("NO.OF WORDS:"+(space+1));
+    }
+}
+
+// 6 VOWELS COUNT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+          Scanner sc=new Scanner(System.in);
+          String s=sc.nextLine();
+          int c=0;
+          for(char ch:s.toCharArray())
+          {
+          if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u'||ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U')
+          c++;
+          }
+          System.out.print("VOWELS COUNT:"+c);
+    }
+}
+
+// 7
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+          Scanner sc=new Scanner(System.in);
+          String s=sc.nextLine().toLowerCase();
+          int c=0;
+          for(char ch:s.toCharArray())
+          {
+          if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u')
+          c++;
+          }
+          System.out.print("VOWELS COUNT:"+c);
+    }
+}
+
+// 8 UPPERCASE TO LOWERCASE
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+          Scanner sc=new Scanner(System.in);
+          String s=sc.nextLine();
+          for(char ch:s.toCharArray())
+          {
+          ch=(char)(ch+32);
+          System.out.print(ch);
+          }
+    }
+}
+
+// 9 LOWERCSE TO UPPERCASE
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+          Scanner sc=new Scanner(System.in);
+          String s=sc.nextLine();
+          for(char ch:s.toCharArray())
+          {
+          ch=(char)(ch-32);
+          System.out.print(ch);
+          }
+    }
+}
+
+// 10 TOGGLE 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+          Scanner sc=new Scanner(System.in);
+          String s=sc.nextLine();
+          for(char ch:s.toCharArray())
+          {
+          if(ch>='A'&&ch<='Z')
+          System.out.print((char)(ch+32));
+          else if(ch>='a'&&ch<='z')
+          System.out.print((char)(ch-32));
+          else
+          System.out.print(ch);
+          }
+    }
+}
+
+// 11 TOGGLE USING ASCII VALUE
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+          Scanner sc=new Scanner(System.in);
+          String s=sc.nextLine();
+          for(char ch:s.toCharArray())
+          {
+          if(ch>=65&&ch<=90)
+          System.out.print((char)(ch+32));
+          else if(ch>=97&&ch<=122)
+          System.out.print((char)(ch-32));
+          else
+          System.out.print(ch);
+          }
+    }
+}
+
+// 12 REVERSE A STRING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+          Scanner sc=new Scanner(System.in);
+          String s=sc.nextLine();
+          String rev="";
+          for(char ch:s.toCharArray())
+          {
+              rev=ch+rev;
+          }
+          System.out.print(rev);
+      }
+}
+
+// 13 UNIQUE CHARACTERS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+          Scanner sc=new Scanner(System.in);
+          String s=sc.nextLine();
+          int arr[]=new int[256];
+          for(char ch:s.toCharArray())
+          {
+             arr[ch]++;
+          }
+          for(int i=0;i<256;i++)
+          {
+              if(arr[i]==1)
+              System.out.print((char)(i));
+          }
+      }
+}
+
+// 14 DUPLICATE ELEMENT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+          Scanner sc=new Scanner(System.in);
+          String s=sc.nextLine();
+          int arr[]=new int[256];
+          for(char ch:s.toCharArray())
+          {
+             arr[ch]++;
+          }
+          for(int i=0;i<256;i++)
+          {
+              if(arr[i]>1)
+              System.out.print((char)(i));
+          }
+      }
+}
+
+// 15 COUNT THE CHARACTERS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+          Scanner sc=new Scanner(System.in);
+          String s=sc.nextLine();
+          int arr[]=new int[256];
+          for(char ch:s.toCharArray())
+          {
+             arr[ch]++;
+          }
+          for(int i=0;i<256;i++)
+          {
+              if(arr[i]>0)
+              System.out.println((char)(i)+" "+arr[i]);
+          }
+      }
+}
+
+// 16 REVERSE A STRING
