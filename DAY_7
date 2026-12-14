@@ -231,7 +231,7 @@ class Main{
       }
 }
 
-// 16 REVERSE A STRING
+// 16 PALINDROME OR NOT 
 import java.util.*;
 class Main{
     public static void main (String[] args) {
