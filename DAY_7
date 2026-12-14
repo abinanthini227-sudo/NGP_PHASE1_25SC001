@@ -232,3 +232,21 @@ class Main{
 }
 
 // 16 REVERSE A STRING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+          Scanner sc=new Scanner(System.in);
+          String s=sc.nextLine();
+          String rev="";
+          for(char ch:s.toCharArray())
+          {
+              rev=ch+rev;
+          }
+          if(s.equals(rev))
+          System.out.print("STRING PALINDROME");
+          else
+          System.out.print("NOT A STRING PALINDROME");
+      }
+}
+
+// 17
