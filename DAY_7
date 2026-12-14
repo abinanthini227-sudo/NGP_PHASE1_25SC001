@@ -284,3 +284,29 @@ public class Main {
         }
     }
 }
+// 19 APPEND A STRING USING STRINGBUILDER
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s1=sc.nextLine();
+        String s2=sc.nextLine();
+        StringBuilder sb=new StringBuilder(s1);
+        sb.append(s2);
+        System.out.print(sb);
+    }
+}
+
+// 20 DELETE A STRING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s1=sc.nextLine();
+        int st=sc.nextInt();
+        int e=sc.nextInt();
+        StringBuilder sb=new StringBuilder(s1);
+        sb.delete(st,e);
+        System.out.print(sb);
+    }
+}
