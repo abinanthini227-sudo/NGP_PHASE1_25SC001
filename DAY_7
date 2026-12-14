@@ -310,3 +310,15 @@ class Main{
         System.out.print(sb);
     }
 }
+//21 DELETE A SPECIFIC CHARACTER
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s1=sc.nextLine();
+        int index=sc.nextInt();
+        StringBuilder sb=new StringBuilder(s1);
+        sb.deleteCharAt(index);
+        System.out.print(sb);
+    }
+}
