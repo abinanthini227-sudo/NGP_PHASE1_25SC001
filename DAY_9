@@ -1,0 +1,151 @@
+// CONSTRUCTOR
+class Main{
+    Main()
+    {
+        System.out.println("Constructor is working");
+    }
+    public static void main (String[] args) {
+        Main obj=new Main();
+        System.out.println("xyz");
+    }
+}
+
+// DEFAULT CONSTRUCTOR
+class Main
+{
+    int rollno;
+    String name;
+    Main()
+    {
+        System.out.print(rollno+" "+name);
+    }
+    public static void main (String[] args) {
+        Main obj=new Main();
+    }
+}
+
+// PARAMETERIZED CONSTRUCTOR
+import java.util.*;
+class Main
+{
+    int rollno;
+    String name;
+    Main(int r,String n)
+    {
+        this.rollno=r;
+        this.name=n;
+        System.out.print(rollno+" "+name);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int r=sc.nextInt();
+        String n=sc.nextLine();
+        Main obj=new Main(r,n);
+    }
+}
+
+// COPY CONSTRUCTOR
+import java.util.*;
+class Main
+{
+    int rollno;
+    String name;
+    Main(int r,String n)
+    {
+        this.rollno=r;
+        this.name=n;
+    }
+    Main(Main obj)
+    {
+        obj.rollno=28;
+        obj.name="abc"; 
+    }
+    void display()
+    {
+        System.out.print(rollno+" "+name);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int r=sc.nextInt();
+        String n=sc.nextLine();
+        Main obj1=new Main(r,n);
+        Main obj2=new Main(obj1);
+        obj1.display();
+    }
+}
+
+// AREA OF RECTANGLE USING CONSTRUCTOR
+import java.util.*;
+class Main
+{
+    int length;
+    int breadth;
+    Main(int l,int b)
+    {
+        this.length=l;
+        this.breadth=b;
+    }
+    void area()
+    {
+        System.out.print("Area of rectangle:"+(length*breadth));
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int l=sc.nextInt();
+        int b=sc.nextInt();
+        Main obj=new Main(l,b);
+        obj.area();
+    }
+}
+
+//SIMPPLE INTEREST
+import java.util.*;
+class Main{
+    double principal;
+    double rate;
+    double time;
+    Main(double p,double r,double t)
+    {
+        this.principal=p;
+        this.rate=r;
+        this.time=t;
+    }
+    void display()
+    {
+        double ans=(principal*rate*time)/100;
+        System.out.print("Simple Interest:"+ans);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        double p=sc.nextInt();
+        double r=sc.nextInt();
+        double t=sc.nextInt();
+        Main obj=new Main(p,r,t);
+        obj.display();
+    }
+}
+
+// SQUARE AND CUBE
+import java.util.*;
+class Main{
+    int num;
+    Main(int n)
+    {
+        this.num=n;
+    }
+    void square()
+    {
+        System.out.println("Square:"+(num*num));
+    }
+    void cube()
+    {
+        System.out.println("Cube:"+(num*num*num));
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        Main obj=new Main(n);
+        obj.square();
+        obj.cube();
+    }
+}
