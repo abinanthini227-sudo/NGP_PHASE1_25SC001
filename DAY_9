@@ -98,7 +98,7 @@ class Main
     }
 }
 
-//SIMPPLE INTEREST
+//SIMPLE INTEREST
 import java.util.*;
 class Main{
     double principal;
@@ -149,7 +149,7 @@ class Main{
         obj.cube();
     }
 }
-// PERFECT SQUARE
+// PERFECT SQUARE(METHOD 1)
 import java.util.*;
 class Main{
     void ps()
@@ -175,4 +175,104 @@ class Main{
     }
 }
 
-// PERFECT CUBE
+// PERFECT CUBE(METH0D 2)
+import java.util.*;
+class Main{
+    void pc(int n)
+    {
+        int x=0;
+        for(int i=0;i<n/2;i++)
+        {
+            if(i*i*i==n)
+            {
+                x=1;
+                System.out.print("Perfect Cube");
+                break;
+            }
+        }
+        if(x==0)
+        System.out.print("Not a Perfect Cube");
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        Main m=new Main();
+        m.pc(n);
+    }
+}
+
+// ADAM NUMBER(METHOD 3)
+import java.util.*;
+
+class Main
+{
+    void adam()
+    {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        int sq = n * n;
+        int rev = 0, temp = n;
+
+        while(temp > 0)
+        {
+            rev = rev * 10 + temp % 10;
+            temp = temp / 10;
+        }
+
+        int revsq = rev * rev;
+        int rev2 = 0;
+
+        while(revsq > 0)
+        {
+            rev2 = rev2 * 10 + revsq % 10;
+            revsq = revsq / 10;
+        }
+
+        if(sq == rev2)
+            System.out.println("Adam Number");
+        else
+            System.out.println("Not Adam Number");
+    }
+
+    public static void main(String args[])
+    {
+        Main obj = new Main();
+        obj.adam();
+    }
+}
+
+// HARSHAD NUMBER(METHOD 4)
+import java.util.*;
+
+class Main
+{
+    int harshad(int n)
+    {
+        int temp = n, sum = 0;
+
+        while(temp > 0)
+        {
+            sum = sum + temp % 10;
+            temp = temp / 10;
+        }
+
+        if(n % sum == 0)
+            return 1;
+        else
+            return 0;
+    }
+
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        Main obj = new Main();
+
+        if(obj.harshad(n) == 1)
+            System.out.println("Harshad Number");
+        else
+            System.out.println("Not Harshad Number");
+    }
+}
