@@ -224,27 +224,6 @@ class Main{
     }
 }
 
-// FINAL VARIABLE
-class A{
-    void display1()
-    {
-        System.out.println("Class A");
-    }
-}
-class B extends A{
-    void display2()
-    {
-        System.out.println("Class B"); 
-    }
-}
-class Main{
-    public static void main (String[] args) {
-       final int a=20;
-       a=30;
-       System.out.println(a);
-    }
-}
-
 ERROR
 Main.java:16: error: cannot assign a value to final variable a
        a=30;
