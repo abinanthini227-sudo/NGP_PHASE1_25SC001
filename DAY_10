@@ -1,0 +1,325 @@
+// SINGLE INHERITANCE
+class Grandfather{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Father f=new Father();
+        Grandfather g=new Grandfather();
+        g.gen1();
+        f.gen2();
+        f.gen1();
+    }
+}
+
+// MULTILEVEL INHERITANCE
+class Grandfather{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void gen3()
+    {
+        System.out.println("Diamond");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        System.out.println("Multilevel Inheritance");
+        System.out.println("\nSon properties");
+        Son s=new Son();
+        s.gen3();
+        s.gen2();
+        s.gen1();
+        System.out.println("\nFather properties");
+        Father f=new Father();
+        f.gen2();
+        f.gen1();
+        System.out.println("\nGrandfather");
+        Grandfather g=new Grandfather();
+        g.gen1();
+    }
+}
+
+// HIERARCHICAL INHERITANCE
+class Father{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void gen31()
+    {
+        System.out.println("Diamond");
+    }
+}
+class Daughter extends Father{
+    void gen32()
+    {
+        System.out.println("Platinum");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        System.out.println("Hierarchical inheritance");
+        System.out.println("\nSon properties");
+        Son s=new Son();
+        s.gen31();
+        s.gen2();
+        System.out.println("\nDaughter properties");
+        Daughter d=new Daughter();
+        d.gen32();
+        d.gen2();
+        System.out.println("\nFather properties");
+        Father f=new Father();
+        f.gen2();
+    }
+}
+
+// HYBRID INHERITANCE
+class Grandfather{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class Mother extends Father{
+    void gen21()
+    {
+        System.out.println("Cash");
+    }
+}
+class Son extends Father{
+    void gen3()
+    {
+        System.out.println("Diamond");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        System.out.println("Hybrid inheritance");
+        System.out.println("\nSon properties");
+        Son s=new Son();
+        s.gen3();
+        s.gen2();
+        s.gen1();
+        System.out.println("\nFather properties");
+        Father f=new Father();
+        f.gen2();
+        f.gen1();
+        System.out.println("\nMother properties");
+        Mother m=new Mother();
+        m.gen21();
+        m.gen2();
+        m.gen1();
+        System.out.println("\nGrandfather");
+        Grandfather g=new Grandfather();
+        g.gen1();
+    }
+}
+
+// FINAL CLASS
+final class A{
+    void display1()
+    {
+        System.out.println("Class A");
+    }
+}
+class B extends A{
+    void display2()
+    {
+        System.out.println("Class B"); 
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        B obj=new B();
+        obj.display2();
+        obj.display1();
+        A obj1=new A();
+        obj1.display1();
+    }
+}
+
+ERROR:
+Main.java:7: error: cannot inherit from final A
+class B extends A{
+                ^
+1 error
+
+
+// FINAL METHOD
+class A{
+    final void display()
+    {
+        System.out.println("Class A");
+    }
+}
+class B extends A{
+    void display()
+    {
+        System.out.println("Class B"); 
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        B obj=new B();
+        obj.display();
+        obj.display();
+        A obj1=new A();
+        obj1.display();
+    }
+}
+
+ERROR
+Main.java:8: error: display() in B cannot override display() in A
+    void display()
+         ^
+  overridden method is final
+1 error
+
+
+// FINAL VARIABLE
+class A{
+    void display1()
+    {
+        System.out.println("Class A");
+    }
+}
+class B extends A{
+    void display2()
+    {
+        System.out.println("Class B"); 
+    }
+}
+class Main{
+    public static void main (String[] args) {
+       final int a=20;
+       a=30;
+       System.out.println(a);
+    }
+}
+
+// FINAL VARIABLE
+class A{
+    void display1()
+    {
+        System.out.println("Class A");
+    }
+}
+class B extends A{
+    void display2()
+    {
+        System.out.println("Class B"); 
+    }
+}
+class Main{
+    public static void main (String[] args) {
+       final int a=20;
+       a=30;
+       System.out.println(a);
+    }
+}
+
+ERROR
+Main.java:16: error: cannot assign a value to final variable a
+       a=30;
+       ^
+1 error
+
+
+// Bank Account Management Using Encapsulation in Java
+Write a Java program to create a class called BankAccount using encapsulation.
+
+The class should contain the following:
+
+1. Declare two private variables:
+- accountHolder – to store the account holder's name.
+- balance – to store the account balance.
+2. Create a constructor to initialize the account holder's name and initial balance.
+
+3. Create getter methods:
+- getAccountHolder() – returns the account holder's name.
+- getBalance() – returns the current balance.
+4. Create a deposit() method:
+- If the deposit amount is greater than 0, add it to the balance.
+- Otherwise, display an invalid deposit message.
+5. Create a withdraw() method:
+- If the withdrawal amount is greater than 0 and less than or equal to the balance, deduct it from the balance.
+- Otherwise, display an insufficient balance or invalid amount message.
+
+class BankAccount
+{
+    private String accountHolder;
+    private double balance;
+    BankAccount(String name,double balance)
+    {
+        this.accountHolder=name;
+        if(balance>=0)
+        this.balance=balance;
+    }
+    public String getAccountHolder()
+    {
+        return accountHolder;
+    }
+    public double getBalance()
+    {
+        return balance;
+    }
+    public void deposit (double amount)
+    {
+        if(amount>0)
+        {
+            balance=balance+amount;
+            System.out.println("Amount deposited");
+        }
+        else 
+        System.out.println("Invalid deposit amount");
+    }
+    public void withdraw(double amount )
+    {
+        if(amount>0 && amount <=balance)
+        {
+            balance =balance -amount;
+            System.out.println("Withdraw successful");
+        }
+        else 
+        System.out.print("insufficient balance or Invalid amount");
+    }
+}
+class Main 
+{
+    public static void main (String[] args) {
+        BankAccount obj=new BankAccount("xyz",5000);
+        System.out.println(obj.getAccountHolder());
+        System.out.println(obj.getBalance());
+        obj.deposit(2000);
+        System.out.println("Balance after deposit"+obj.getBalance());
+        obj.withdraw(1500);
+        System.out.println("Balance after withdraw "+obj.getBalance());
+    }
+}
