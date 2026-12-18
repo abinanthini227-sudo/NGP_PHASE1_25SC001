@@ -391,3 +391,43 @@ Main.java:6: error: Car is not abstract and does not override abstract method st
 class Car extends vehicle{
 ^
 1 error
+
+
+// INTERFACE
+interface camera{
+    void photo();
+}interface music{
+    void playsongs();
+}
+class vivo implements camera,music{
+    public void photo()
+    {
+        System.out.println("clarity is good");
+    }
+    public void playsongs()
+    {
+        System.out.println("sound is clear without noise");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        vivo obj=new vivo();
+        obj.photo();
+        obj.playsongs();
+    }
+}
+
+
+//An online shopping application supports different payment methods such as Google Pay and Credit Card.
+
+The application wants to implement a common interface called Payment to process different payment methods.
+
+Requirements:
+1. Create an interface Payment.
+2. Declare an abstract method pay(double amount).
+3. Create two classes GooglePay and CreditCard that implement the interface.
+4. Override the pay() method in both classes.
+5. Get the payment amount and payment choice from the user.
+6. Display the payment details.
+
+//PROGRAM
