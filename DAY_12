@@ -427,4 +427,89 @@ true
 15. firstElement() 
 Returns the bottom (first) element
 
+
 //PROGRAM USING STACK
+
+
+
+// VECTOR IN BUILD METHODS
+1. add()
+Adds an element at the end of the Vector.
+
+2. addElement()
+Adds an element to the end of the Vector.
+
+3. addAll()
+Adds all elements from another collection to the Vector.
+
+4. get()
+Returns an element from the specified index.
+
+5. set()
+Replaces an existing element at the specified index.
+
+6. remove()
+Removes an element from the specified index or removes the specified element.
+
+7. removeElement()
+Removes the first occurrence of the specified element.
+
+8. removeAll()
+Removes all elements that are present in another collection.
+
+9. removeAllElements()
+Removes all elements from the Vector.
+
+10. elementAt()
+Returns the element at the specified index.
+
+11. firstElement()
+Returns the first element of the Vector.
+
+12. lastElement()
+Returns the last element of the Vector.
+
+13. insertElementAt()
+Inserts an element at the specified index.
+
+14. size()
+Returns the total number of elements in the Vector.
+
+15. capacity()
+Returns the current storage capacity of the Vector.
+
+16. isEmpty()
+Checks whether the Vector is empty or not.
+
+17. contains()
+Checks whether the specified element is present in the Vector.
+
+18. indexOf()
+Returns the index of the first occurrence of the specified element.
+
+19. lastIndexOf()
+Returns the index of the last occurrence of the specified element.
+
+20. clear()
+Removes all elements from the Vector.
+
+21. ensureCapacity()
+Increases the capacity if needed to store the specified number of elements.
+
+22. trimToSize()
+Reduces the capacity of the Vector to match its current size.
+
+23. clone()
+Creates a shallow copy of the Vector.
+
+24. toArray()
+Converts the Vector into an array.
+
+25. iterator()
+Returns an iterator to access the elements one by one.
+
+26. toString()
+Returns the Vector elements in String format.
+
+
+//VECTOR PROGRAM
