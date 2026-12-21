@@ -1,0 +1,350 @@
+// ARRAYLIST
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        obj.add(10);
+        obj.add(20);
+        obj.add(3.5);
+        obj.add("a");
+        obj.add("hello");
+        System.out.print(obj);
+    }
+}
+
+// ARRAYLIST FROM USER
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.print(obj);
+    }
+}
+
+//ARRAYLIST USING GENERIC
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList <Integer>obj=new ArrayList<Integer>();
+        obj.add(10);
+        obj.add(20);
+        System.out.print(obj);
+    }
+}
+
+//ARRAYLIST USING GENERIC ERROR
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList <Integer>obj=new ArrayList<Integer>();
+        obj.add(10);
+        obj.add(20);
+        obj.add(2.5);
+        System.out.print(obj);
+    }
+}
+
+ERROR
+Main.java:7: error: incompatible types: double cannot be converted to Integer
+        obj.add(2.5);
+                ^
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+1 error
+
+//ARRAYLIST ADDING VALUE IN A INDEX
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.add(1,50);
+        System.out.print(obj);
+    }
+}
+
+//ARRAYLIST PRINT SPECIFIC INDEX
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.add(1,50);
+        System.out.println(obj);
+        System.out.print(obj.get(3));
+    }
+}
+
+// SET AND GET METHOD ARRAYLIST
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.set(1,100);// replace the element by index value
+        System.out.println(obj);
+        obj.remove(4);//4 is index value
+        System.out.println(obj);
+    }
+}
+
+
+//REMOVE BY VALUE AND SIZE OF AN ARRAY
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(100));//remove by value
+        System.out.println(obj);
+        System.out.println(obj.size());//size of an array
+    }
+}
+
+//CONTAINS AND CLEAR USING ARRAYLIST
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        System.out.println(obj.contains(10));//whether the value is present or not
+        obj.clear();// clear the list
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());//whether the list is empty or not
+    }
+}
+
+//FINDING THE INDEX VALUE OF AN ARRAY
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());//whether the list is empty or not
+        System.out.println(obj);
+        System.out.println(obj.indexOf(10));
+        System.out.println(obj.lastIndexOf(50));
+    }
+}
+
+//LINKEDLIST
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedList obj=new LinkedList();
+        obj.add(10);
+        obj.add(20);
+        System.out.println("Used to add elements to the LinkedList.");
+        System.out.println(obj);
+        
+        obj.addFirst(5);
+        System.out.println("Adds element at the beginning");
+        System.out.println(obj);
+        
+        obj.addLast(30);
+        System.out.println("Adds element at the end.");
+        System.out.println(obj);
+        
+        System.out.println("Access a specific index element.");
+        System.out.println(obj.get(1));
+       
+        System.out.println("Returns the first element.");
+        System.out.println(obj.getFirst());
+     
+        System.out.println("Returns the last element");
+        System.out.println(obj.getLast());
+        
+        System.out.println("Replace the value");
+        obj.set(1, 100);
+        System.out.println(obj);
+        
+        obj.remove(2);
+        System.out.println("Removes element using index.");
+        System.out.println(obj);
+        
+        obj.removeFirst();
+        System.out.println("Removes the first element.");
+        System.out.println(obj);
+        
+        obj.removeLast();
+        System.out.println("Removes the last element.");
+        System.out.println(obj);
+      
+        System.out.println("Checks whether element exists or not");
+        System.out.println(obj.contains(100));
+        
+        System.out.println("Returns total number of elements");
+        obj.size();
+        System.out.println(obj.size());
+        
+        obj.clear();
+        System.out.println("Removes all elements from the LinkedList.");
+        System.out.println(obj);
+    
+        System.out.println("Checks whether list is empty");
+        System.out.println(obj.isEmpty());
+    }
+}
+
+
+//A college wants to develop a simple Student Marks Management System using Java ArrayList.
+The application should collect marks from students and calculate their total and average marks.
+Problem Statement
+Create a Java program using a class called Student.
+Sample Input
+Enter 5 subject marks:
+
+80
+90
+75
+60
+85
+
+Expected Output
+Student Marks:
+
+80
+90
+75
+60
+85
+
+Total Marks: 390
+Average Marks: 78.0
+
+//PROGRAM
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        ArrayList<Integer>m=new ArrayList<Integer>();
+        int total=0;
+        int i,n;
+        n=sc.nextInt();
+        System.out.println("Enter "+n+" Students marks");
+        for(i=0;i<n;i++)
+        {
+            m.add(sc.nextInt());
+        }
+        System.out.println("\nStudent marks:");
+        for(int marks:m)
+        {
+            System.out.println(marks+" ");
+            total+=marks;
+        }
+        System.out.println("\nTotal marks:"+total);
+        System.out.println();
+        double avg=(double)(total/n);
+        System.out.println("Average Marks:"+avg);
+    }
+}
+
+//Scenario: Supermarket Billing System
+A supermarket wants to develop a Java application to calculate customers' shopping bills. The application should collect the prices of 5 products and calculate the total amount, discount and final bill.
+Problem Statement
+Create a Java program using a class called Shopping.
+6. Calculate the discount based on the following conditions:
+Total purchase amount	Discount
+Below ₹1,000	        No discount
+₹1,000 – ₹2,999	          10%
+₹3,000 – ₹4,999	          15%
+₹5,000 and above	  20%
+Sample Input
+Enter 5 product prices:
+
+500
+1200
+800
+1500
+1000
+
+Expected Output
+Product Prices:
+
+500
+1200
+800
+1500
+1000
+
+Total Amount: Rs. 5000
+
+Discount: 20%
+
+Discount Amount: Rs. 1000
+
+Final Bill Amount: Rs. 4000
+
+//PROGRAM
+import java.util.*;
+class Shopping 
+{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+ArrayList<Integer> p=new ArrayList();
+int t=0;
+
+int n=obj.nextInt();
+System.out.println("Enter product price");
+for(int i=0;i<n;i++)
+p.add(obj.nextInt());
+System.out.println("Product Prices :");
+for(int pc:p)
+{
+    System.out.println(pc+" ");
+    t+=pc;
+}
+System.out.println();
+double d=0;
+if(t>=5000)
+d=20;
+else if(t>=3000)
+d=15;
+else if(t>=1000)
+d=10;
+else 
+d=0;
+double da=d/100*t;
+double fa=t-da;
+System.out.println("Total Amount: Rs. "+t);
+System.out.println("Discount: "+d);
+System.out.println("Discount Amount: Rs. "+da);
+System.out.println("Final Bill Amount: Rs. "+fa);
+
+    }
+}
+
