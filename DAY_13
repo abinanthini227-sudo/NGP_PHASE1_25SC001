@@ -1,0 +1,655 @@
+//HASHSET
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        HashSet obj=new HashSet();
+        obj.add(10);
+        obj.add(00);
+        obj.add(00);
+        obj.add(11);
+        System.out.println(obj);
+    }
+}
+1. add()
+Adds an element to the HashSet. Duplicate elements are not allowed.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+2. remove()
+Removes the specified element from the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.remove(10);
+
+3. contains()
+Checks whether the specified element is present in the HashSet. Returns true or false.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.contains(20);
+
+4. size()
+Returns the total number of elements present in the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+hs.size();
+
+5. isEmpty()
+Checks whether the HashSet is empty. Returns true if empty, otherwise false.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.isEmpty();
+
+6. clear()
+Removes all elements from the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+hs.clear();
+
+7. addAll()
+Adds all elements from another collection into the HashSet. Duplicate elements are ignored.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+
+HashSet<Integer> hs2 = new HashSet<>();
+hs2.add(20);
+hs2.add(30);
+
+hs.addAll(hs2);
+
+8. removeAll()
+Removes all elements that are common between two collections from the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+HashSet<Integer> hs2 = new HashSet<>();
+hs2.add(20);
+hs2.add(30);
+
+hs.removeAll(hs2);
+
+9. retainAll()
+Keeps only the common elements between two collections and removes the remaining elements.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+HashSet<Integer> hs2 = new HashSet<>();
+hs2.add(20);
+hs2.add(30);
+
+hs.retainAll(hs2);
+
+10. iterator()
+Returns an iterator to traverse the elements present in the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+Iterator<Integer> it = hs.iterator();
+
+//HASHSET PROGRAM
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        HashSet<Integer> obj=new HashSet();
+        obj.add(10);
+        obj.add(00);
+        obj.add(00);
+        obj.add(11);
+        System.out.println(obj);
+        obj.remove(10);
+        System.out.println(obj);
+        obj.contains(0);
+        System.out.println(obj);
+        System.out.println(obj.size());
+        System.out.println(obj.isEmpty());
+        obj.clear();
+        System.out.println(obj);
+    }
+}
+//rsemove all
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        HashSet<Integer> obj=new HashSet();
+        obj.add(10);
+        obj.add(9);
+        obj.add(8);
+        obj.add(7);
+        HashSet<Integer> obj1=new HashSet();
+        obj1.add(10);
+        obj1.add(91);
+        obj1.add(81);
+        obj1.add(71);
+        obj1.removeAll(obj);
+        System.out.println(obj1);
+    }
+}
+//retainall
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        HashSet<Integer> obj=new HashSet();
+        obj.add(10);
+        obj.add(9);
+        obj.add(8);
+        obj.add(7);
+        HashSet<Integer> obj1=new HashSet();
+        obj1.add(10);
+        obj1.add(91);
+        obj1.add(81);
+        obj1.add(71);
+        obj.retainAll(obj1);
+        System.out.println(obj);
+    }
+}
+
+//ITERATOR
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+
+        HashSet<Integer> hs = new HashSet<>();
+
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+
+        Iterator<Integer> it = hs.iterator();
+
+        while(it.hasNext()) {
+            System.out.println(it.next());
+        }
+    }
+}
+
+//Common Inbuilt Methods in LinkedHashSet
+1. add()
+Adds an element to the LinkedHashSet. Duplicate elements are not allowed.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.add(20);
+lhs.add(30);
+
+2. remove()
+Removes the specified element from the LinkedHashSet.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.add(20);
+lhs.add(30);
+lhs.remove(10);
+
+3. contains()
+Checks whether the specified element is present in the LinkedHashSet. Returns true or false.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.add(20);
+lhs.contains(20);
+
+4. size()
+Returns the total number of elements present in the LinkedHashSet.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.add(20);
+lhs.add(30);
+lhs.size();
+
+5. isEmpty()
+Checks whether the LinkedHashSet is empty. Returns true if empty; otherwise, false.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.isEmpty();
+
+6. clear()
+Removes all elements from the LinkedHashSet.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.add(20);
+lhs.add(30);
+lhs.clear();
+
+7. addAll()
+Adds all elements from another collection into the LinkedHashSet. Duplicate elements are ignored.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.add(20);
+
+LinkedHashSet<Integer> lhs2 = new LinkedHashSet<>();
+lhs2.add(20);
+lhs2.add(30);
+
+lhs.addAll(lhs2);
+
+8. removeAll()
+Removes all elements from the first LinkedHashSet that are present in the second LinkedHashSet.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.add(20);
+lhs.add(30);
+
+LinkedHashSet<Integer> lhs2 = new LinkedHashSet<>();
+lhs2.add(20);
+lhs2.add(30);
+
+lhs.removeAll(lhs2);
+
+9. retainAll()
+Keeps only the common elements between two LinkedHashSets and removes the remaining elements.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.add(20);
+lhs.add(30);
+
+LinkedHashSet<Integer> lhs2 = new LinkedHashSet<>();
+lhs2.add(20);
+lhs2.add(30);
+
+lhs.retainAll(lhs2);
+
+10. iterator()
+Returns an Iterator object to traverse the elements in the LinkedHashSet one by one.
+LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+lhs.add(10);
+lhs.add(20);
+lhs.add(30);
+
+Iterator<Integer> it = lhs.iterator();
+
+
+//LINKEDHASHSET PROGRAM
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+
+        System.out.println("Enter number of elements:");
+        int n = sc.nextInt();
+
+        System.out.println("Enter elements:");
+        for (int i = 0; i < n; i++) {
+            lhs.add(sc.nextInt());
+        }
+
+        System.out.println("LinkedHashSet: " + lhs);
+
+        // 1. add()
+        System.out.println("Enter element to add:");
+        int a = sc.nextInt();
+        lhs.add(a);
+        System.out.println("After add(): " + lhs);
+
+        // 2. remove()
+        System.out.println("Enter element to remove:");
+        int r = sc.nextInt();
+        lhs.remove(r);
+        System.out.println("After remove(): " + lhs);
+
+        // 3. contains()
+        System.out.println("Enter element to search:");
+        int c = sc.nextInt();
+        System.out.println("Contains: " + lhs.contains(c));
+
+        // 4. size()
+        System.out.println("Size: " + lhs.size());
+
+        // 5. isEmpty()
+        System.out.println("Is Empty: " + lhs.isEmpty());
+
+        // 6. clear()
+        LinkedHashSet<Integer> temp = new LinkedHashSet<>(lhs);
+        temp.clear();
+        System.out.println("After clear(): " + temp);
+
+        // 7. addAll()
+        LinkedHashSet<Integer> lhs2 = new LinkedHashSet<>();
+        System.out.println("Enter number of elements for second set:");
+        int m = sc.nextInt();
+
+        System.out.println("Enter second set elements:");
+        for (int i = 0; i < m; i++) {
+            lhs2.add(sc.nextInt());
+        }
+
+        LinkedHashSet<Integer> s1 = new LinkedHashSet<>(lhs);
+        s1.addAll(lhs2);
+        System.out.println("After addAll(): " + s1);
+
+        // 8. removeAll()
+        LinkedHashSet<Integer> s2 = new LinkedHashSet<>(lhs);
+        s2.removeAll(lhs2);
+        System.out.println("After removeAll(): " + s2);
+
+        // 9. retainAll()
+        LinkedHashSet<Integer> s3 = new LinkedHashSet<>(lhs);
+        s3.retainAll(lhs2);
+        System.out.println("After retainAll(): " + s3);
+
+        // 10. iterator()
+        System.out.println("Using iterator():");
+        Iterator<Integer> it = lhs.iterator();
+
+        while (it.hasNext()) {
+            System.out.println(it.next());
+        }
+
+        sc.close();
+    }
+}
+
+//TREESET IN BUILD METHODS
+1. add()
+Adds an element to the TreeSet. Duplicate elements are not allowed. Elements are stored in ascending order by default.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(30);
+ts.add(10);
+ts.add(20);
+
+2. remove()
+Removes the specified element from the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.remove(10);
+
+3. contains()
+Checks whether the specified element is present in the TreeSet. Returns true or false.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.contains(20);
+
+4. size()
+Returns the total number of elements present in the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.size();
+
+5. isEmpty()
+Checks whether the TreeSet is empty. Returns true if empty; otherwise, false.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.isEmpty();
+
+6. clear()
+Removes all elements from the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.clear();
+
+7. addAll()
+Adds all elements from another collection into the TreeSet. Duplicate elements are ignored.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+
+TreeSet<Integer> ts2 = new TreeSet<>();
+ts2.add(20);
+ts2.add(30);
+
+ts.addAll(ts2);
+
+8. removeAll()
+Removes all elements from the first TreeSet that are present in the second TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+
+TreeSet<Integer> ts2 = new TreeSet<>();
+ts2.add(20);
+ts2.add(30);
+
+ts.removeAll(ts2);
+
+9. retainAll()
+Keeps only the common elements between two TreeSets and removes the remaining elements.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+
+TreeSet<Integer> ts2 = new TreeSet<>();
+ts2.add(20);
+ts2.add(30);
+
+ts.retainAll(ts2);
+
+10. iterator()
+Returns an Iterator object to traverse the elements in the TreeSet one by one in ascending order.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(30);
+ts.add(10);
+ts.add(20);
+
+Iterator<Integer> it = ts.iterator();
+11. first()
+Returns the first (smallest) element in the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(30);
+ts.add(10);
+ts.add(20);
+ts.first();
+12. last()
+Returns the last (largest) element in the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(30);
+ts.add(10);
+ts.add(20);
+ts.last();
+13. higher()
+Returns the smallest element strictly greater than the specified element.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.higher(20);
+14. lower()
+Returns the largest element strictly smaller than the specified element.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.lower(20);
+15. ceiling()
+Returns the smallest element greater than or equal to the specified element.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.ceiling(15);
+16. floor()
+Returns the largest element smaller than or equal to the specified element.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.floor(25);
+17. pollFirst()
+Removes and returns the first (smallest) element. Returns null if the TreeSet is empty.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.pollFirst();
+18. pollLast()
+Removes and returns the last (largest) element. Returns null if the TreeSet is empty.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.pollLast();
+19. descendingSet()
+Returns a reverse-order view of the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.descendingSet();
+20. subSet()
+Returns a view of elements within the specified range. The starting value is included and the ending value is excluded by default.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.add(40);
+ts.subSet(10, 30);
+
+
+//TREESET PROGRAM
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        TreeSet<Integer> ts = new TreeSet<>();
+
+        System.out.println("Enter number of elements:");
+        int n = sc.nextInt();
+
+        System.out.println("Enter elements:");
+        for (int i = 0; i < n; i++) {
+            ts.add(sc.nextInt());
+        }
+
+        System.out.println("TreeSet: " + ts);
+
+        // 1. add()
+        System.out.println("Enter element to add:");
+        int a = sc.nextInt();
+        ts.add(a);
+        System.out.println("After add(): " + ts);
+
+        // 2. remove()
+        System.out.println("Enter element to remove:");
+        int r = sc.nextInt();
+        ts.remove(r);
+        System.out.println("After remove(): " + ts);
+
+        // 3. contains()
+        System.out.println("Enter element to search:");
+        int c = sc.nextInt();
+        System.out.println("Contains: " + ts.contains(c));
+
+        // 4. size()
+        System.out.println("Size: " + ts.size());
+
+        // 5. isEmpty()
+        System.out.println("Is Empty: " + ts.isEmpty());
+
+        // 6. clear()
+        TreeSet<Integer> t1 = new TreeSet<>(ts);
+        t1.clear();
+        System.out.println("After clear(): " + t1);
+
+        // 7. addAll()
+        TreeSet<Integer> ts2 = new TreeSet<>();
+        System.out.println("Enter number of elements for second TreeSet:");
+        int m = sc.nextInt();
+
+        System.out.println("Enter second TreeSet elements:");
+        for (int i = 0; i < m; i++) {
+            ts2.add(sc.nextInt());
+        }
+
+        TreeSet<Integer> t2 = new TreeSet<>(ts);
+        t2.addAll(ts2);
+        System.out.println("After addAll(): " + t2);
+
+        // 8. removeAll()
+        TreeSet<Integer> t3 = new TreeSet<>(ts);
+        t3.removeAll(ts2);
+        System.out.println("After removeAll(): " + t3);
+
+        // 9. retainAll()
+        TreeSet<Integer> t4 = new TreeSet<>(ts);
+        t4.retainAll(ts2);
+        System.out.println("After retainAll(): " + t4);
+
+        // 10. iterator()
+        System.out.println("Using iterator():");
+        Iterator<Integer> it = ts.iterator();
+        while (it.hasNext()) {
+            System.out.println(it.next());
+        }
+
+        // 11. first()
+        if (!ts.isEmpty()) {
+            System.out.println("First: " + ts.first());
+        }
+
+        // 12. last()
+        if (!ts.isEmpty()) {
+            System.out.println("Last: " + ts.last());
+        }
+
+        // 13. higher()
+        System.out.println("Enter value for higher():");
+        int h = sc.nextInt();
+        System.out.println("Higher: " + ts.higher(h));
+
+        // 14. lower()
+        System.out.println("Enter value for lower():");
+        int l = sc.nextInt();
+        System.out.println("Lower: " + ts.lower(l));
+
+        // 15. ceiling()
+        System.out.println("Enter value for ceiling():");
+        int ce = sc.nextInt();
+        System.out.println("Ceiling: " + ts.ceiling(ce));
+
+        // 16. floor()
+        System.out.println("Enter value for floor():");
+        int f = sc.nextInt();
+        System.out.println("Floor: " + ts.floor(f));
+
+        // 17. pollFirst()
+        TreeSet<Integer> t5 = new TreeSet<>(ts);
+        System.out.println("Poll First: " + t5.pollFirst());
+        System.out.println("After pollFirst(): " + t5);
+
+        // 18. pollLast()
+        TreeSet<Integer> t6 = new TreeSet<>(ts);
+        System.out.println("Poll Last: " + t6.pollLast());
+        System.out.println("After pollLast(): " + t6);
+
+        // 19. descendingSet()
+        System.out.println("Descending Set: " + ts.descendingSet());
+
+        // 20. subSet()
+        System.out.println("Enter starting value for subSet():");
+        int s = sc.nextInt();
+
+        System.out.println("Enter ending value for subSet():");
+        int e = sc.nextInt();
+
+        System.out.println("SubSet: " + ts.subSet(s, e));
+
+        sc.close();
+    }
+}
