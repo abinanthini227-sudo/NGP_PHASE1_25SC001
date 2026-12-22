@@ -177,6 +177,7 @@ class Main {
     }
 }
 
+
 //Common Inbuilt Methods in LinkedHashSet
 1. add()
 Adds an element to the LinkedHashSet. Duplicate elements are not allowed.
@@ -453,6 +454,7 @@ ts.add(30);
 ts.add(10);
 ts.add(20);
 ts.first();
+
 12. last()
 Returns the last (largest) element in the TreeSet.
 TreeSet<Integer> ts = new TreeSet<>();
@@ -460,6 +462,7 @@ ts.add(30);
 ts.add(10);
 ts.add(20);
 ts.last();
+
 13. higher()
 Returns the smallest element strictly greater than the specified element.
 TreeSet<Integer> ts = new TreeSet<>();
@@ -467,6 +470,7 @@ ts.add(10);
 ts.add(20);
 ts.add(30);
 ts.higher(20);
+
 14. lower()
 Returns the largest element strictly smaller than the specified element.
 TreeSet<Integer> ts = new TreeSet<>();
@@ -481,6 +485,7 @@ ts.add(10);
 ts.add(20);
 ts.add(30);
 ts.ceiling(15);
+
 16. floor()
 Returns the largest element smaller than or equal to the specified element.
 TreeSet<Integer> ts = new TreeSet<>();
@@ -488,6 +493,7 @@ ts.add(10);
 ts.add(20);
 ts.add(30);
 ts.floor(25);
+
 17. pollFirst()
 Removes and returns the first (smallest) element. Returns null if the TreeSet is empty.
 TreeSet<Integer> ts = new TreeSet<>();
@@ -495,6 +501,7 @@ ts.add(10);
 ts.add(20);
 ts.add(30);
 ts.pollFirst();
+
 18. pollLast()
 Removes and returns the last (largest) element. Returns null if the TreeSet is empty.
 TreeSet<Integer> ts = new TreeSet<>();
@@ -502,6 +509,7 @@ ts.add(10);
 ts.add(20);
 ts.add(30);
 ts.pollLast();
+
 19. descendingSet()
 Returns a reverse-order view of the TreeSet.
 TreeSet<Integer> ts = new TreeSet<>();
@@ -509,6 +517,7 @@ ts.add(10);
 ts.add(20);
 ts.add(30);
 ts.descendingSet();
+
 20. subSet()
 Returns a view of elements within the specified range. The starting value is included and the ending value is excluded by default.
 TreeSet<Integer> ts = new TreeSet<>();
@@ -651,5 +660,155 @@ public class Main {
         System.out.println("SubSet: " + ts.subSet(s, e));
 
         sc.close();
+    }
+}
+
+
+
+//QUEUE USING LINKEDLIST
+1. add()
+Inserts an element into the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+
+2. offer()
+Inserts an element into the queue. Returns true if the insertion is successful.
+Queue<Integer> q = new LinkedList<>();
+q.offer(10);
+q.offer(20);
+q.offer(30);
+
+3. remove()
+Removes and returns the first element from the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.remove();
+
+4. poll()
+Removes and returns the first element. Returns null if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.poll();
+
+5. element()
+Returns the first element without removing it. Throws an exception if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.element();
+
+6. peek()
+Returns the first element without removing it. Returns null if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.peek();
+
+7. size()
+Returns the total number of elements present in the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+q.size();
+
+8. isEmpty()
+Checks whether the queue is empty. Returns true if empty, otherwise false.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.isEmpty();
+
+9. contains()
+Checks whether the specified element is present in the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.contains(20);
+
+10. clear()
+Removes all elements from the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+q.clear();
+
+
+//QUEUE PROGRAM
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Queue<Integer> q = new LinkedList<>();
+        
+        System.out.println("Enter the number of elements:");
+        int n = sc.nextInt();
+
+        System.out.println("Enter the elements:");
+        for (int i = 0; i < n; i++) 
+        {
+            q.add(sc.nextInt());
+        }
+        System.out.println("Queue: " + q);
+
+        // 1. add()
+        q.add(40);
+        System.out.println("After add(): " + q);
+
+        // 2. offer()
+        q.offer(50);
+        System.out.println("After offer(): " + q);
+
+        // 3. remove()
+        System.out.println("remove(): " + q.remove());
+        System.out.println("Queue: " + q);
+
+        // 4. poll()
+        System.out.println("poll(): " + q.poll());
+        System.out.println("Queue: " + q);
+
+        // 5. element()
+        System.out.println("element(): " + q.element());
+
+        // 6. peek()
+        System.out.println("peek(): " + q.peek());
+
+        // 7. size()
+        System.out.println("size(): " + q.size());
+
+        // 8. isEmpty()
+        System.out.println("isEmpty(): " + q.isEmpty());
+
+        // 9. contains()
+        System.out.println("Enter element to search:");
+        int key = sc.nextInt();
+        System.out.println("contains(): " + q.contains(key));
+
+        // 10. clear()
+        q.clear();
+        System.out.println("After clear(): " + q);
+        System.out.println("isEmpty(): " + q.isEmpty());
+
+        sc.close();
+    }
+}
+
+
+//PRIORITY QUEUE
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        PriorityQueue p=new PriorityQueue();
+        p.add(10);
+        p.add(5);
+        p.add(3);
+        p.add(12);
+        p.add(1);
+        p.add(15);
+        System.out.print(p);
     }
 }
