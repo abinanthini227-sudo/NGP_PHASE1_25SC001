@@ -1,4 +1,4 @@
-//HAED RECURSION
+//HEAD RECURSION
 class Main{
 static void display(int n)
 {
@@ -103,3 +103,37 @@ class Main{
 }
 
 //
+import java.util.*;
+class Main{
+    static void fun(int n)
+    {
+        if(n==0)
+        return;
+        fun(n-1);
+        fun(n-1);
+        System.out.print(" * ");
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        fun(n);
+    }
+}
+
+//PRODUCT OF EACH DIGITS
+import java.util.*;
+class Main{
+    static int product(int n)
+    {
+       if(n==0)
+       return 1;
+       int res=product(n/10);
+       return res*(n%10);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int ans=product(n);
+        System.out.print("Product of given digits: "+ans);
+    }
+}
