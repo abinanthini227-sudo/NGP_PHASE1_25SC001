@@ -137,3 +137,24 @@ class Main{
         System.out.print("Product of given digits: "+ans);
     }
 }
+
+//POWER OF SPECIFIC NUMBER
+import java.util.*;
+class Main{
+    static int power(int x,int n)   //x base,n power
+    {
+        if(n==0)
+        return 1;
+        return x*power(x,n-1);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter base:");
+        int b=sc.nextInt();
+        System.out.print("Enter power:");
+        int p=sc.nextInt();
+        System.out.print("Power of specific number: "+power(b,p));
+    }
+}
+
+//COUNT THE NUMBER OF DIGITS BY USING RECURSION
