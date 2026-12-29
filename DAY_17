@@ -1,0 +1,213 @@
+//CIRCULAR DOUBLY LINKEDLIST
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main{
+    Node head,temp;
+    void insert(int d)
+    {
+       Node n=new Node(d);
+       if(head==null)
+       {
+          head=n;
+          temp=n;
+          head.prev=n;
+          head.next=n;
+       }
+       else
+       {
+           temp.next=n;
+           n.prev=temp;
+           n.next=head;
+           head.prev=n;
+           temp=n;
+       }
+    }
+    void display()
+    {
+        if(head==null)
+        {
+            System.out.print("link is empty");
+            return;
+        }
+        else {
+            Node temp=head;
+            do{
+                System.out.print(temp.data+" ");
+                temp=temp.next;
+            }while(temp!=head);
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.display();
+    }
+}
+
+//INSERTION IN SINGLY LINKED LIST
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+public class Main
+{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head==null){
+            head = n;
+            tail = n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void display(){
+        if(head == null){
+            System.out.println("empty");
+            return;
+        }
+        else{
+            Node t =head;
+            while(t!=null){
+                System.out.print(t.data+" ");
+                t=t.next;
+            }
+        }
+    }
+    void insert(int data,int pos){
+        Node n = new Node(data);
+        if(pos ==1){
+            n.next=head;
+            head = n;
+            return;
+        }
+        Node temp=head;
+        for(int i=1;i<pos-1;i++){
+            temp=temp.next;
+            if(temp == null){
+                System.out.println("Invalid");
+                return;
+            }
+        }
+        n.next=temp.next;
+        temp.next=n;
+        temp=null;
+    }
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int d=sc.nextInt();
+Main m = new Main();
+while(d!= -1){
+   m.insert(d);
+   d=sc.nextInt();
+}
+int data = sc.nextInt();
+int pos = sc.nextInt();
+m.insert(data,pos);
+m.display();
+}
+}
+
+//INSERTION IN DOUBLY LINKED LIST
+import java.util.*;
+class Node{
+    int data;
+    Node next,prev;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+public class Main
+{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head==null){
+            head = n;
+            tail = n;
+        }
+        else{
+            tail.next=n;
+            n.prev = tail;
+            tail=n;
+        }
+    }
+    void display(){
+        if(head == null){
+            System.out.println("empty");
+            return;
+        }
+        else{
+            tail=head;
+            while(tail!=null){
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }
+           
+        }
+    }
+    void insert(int data,int pos){
+        Node n = new Node(data);
+        if(pos==1){
+            head.prev=n;
+            n.next=head;
+            head=n;
+            return;
+        }
+        Node temp=head;
+        for(int i=1;i<pos-1;i++){
+            temp=temp.next;
+            if(temp==null){
+                System.out.println("INVALID");
+                return;
+            }
+        }
+        if(temp.next==null){
+            temp.next=n;
+            n.prev=temp;
+            return;
+        }
+        n.next=temp.next;
+        temp.next.prev=n;
+        temp.next=n;
+        n.prev=temp;
+    }
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int d=sc.nextInt();
+Main m = new Main();
+while(d!= -1){
+   m.insert(d);
+   d=sc.nextInt();
+}
+int data = sc.nextInt();
+int pos = sc.nextInt();
+m.insert(data,pos);
+m.display();
+}
+}
